@@ -1,4 +1,6 @@
-MEGANE ROULETTE Ver.0.9
+MEGANE ROULETTE Ver.0.10
 ZIPを展開し、index.html, manifest.json, sw.js, icon-192.png, icon-512.png をGitHub Pagesの同じフォルダに公開してください。Safariで公開URLを開き、共有→ホーム画面に追加。追加したアイコンから起動し、オフライン準備完了を確認してから機内モードで試してください。履歴は端末・ブラウザごとに保存されます。定期的にCSVを保存してください。
 
 横向き専用です。縦向きでは案内画面が表示されます。iOSの画面縦向きロックを解除してください。抽選中の向き変更では抽選をリセットしません。
+
+更新時は index.html と sw.js を両方上書きし、公開後にオンラインでアプリを開き直してください。
